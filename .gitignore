@@ -1,0 +1,10 @@
+# Backstop: never allow secrets/config into this public repo
+.env
+.env.*
+*.key
+*.pem
+*token*
+*secret*
+*credential*
+*.crt
+.DS_Store
